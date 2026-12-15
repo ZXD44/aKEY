@@ -10,6 +10,7 @@
 [![License](https://img.shields.io/badge/License-MIT-2ea043?style=flat-square&logo=opensourceinitiative&logoColor=white)](LICENSE)
 
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square&logo=readme&logoColor=white)](README.md)
+[![ไทย](https://img.shields.io/badge/README-ไทย-2ea043?style=flat-square&logo=readme&logoColor=white)](README-TH.md)
 [![فارسی](https://img.shields.io/badge/README-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-8957e5?style=flat-square&logo=readme&logoColor=white)](README-FA.md)
 [![Legacy](https://img.shields.io/badge/Legacy%20guide-Old%20branch-6e7681?style=flat-square&logo=github&logoColor=white)][old]
 
