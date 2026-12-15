@@ -4,9 +4,9 @@
 
 ### เปิดใช้งาน Windows 10/11 และ Office ได้จริง ในราว 40 วินาที
 
-[![Docs](https://img.shields.io/badge/คู่มือ-nirevil.github.io%2Fwindows--activation-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)][en]
-[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20%7C%20Server-0078d4?style=flat-square&logo=windows&logoColor=white)][hwid]
-[![Office](https://img.shields.io/badge/Office-2013%20%E2%80%93%202024-d83b01?style=flat-square&logo=microsoftoffice&logoColor=white)][ohook]
+[![Docs](https://img.shields.io/badge/Docs-Full%20guide-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)][en]
+[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square&logo=windows&logoColor=white)][hwid]
+[![Office](https://img.shields.io/badge/Office-2013%20--%202024-d83b01?style=flat-square&logo=microsoftoffice&logoColor=white)][ohook]
 
 </div>
 
