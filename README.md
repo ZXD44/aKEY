@@ -1,6 +1,6 @@
 <div align="center">
 
-# Akey
+# aKEY
 
 ### เปิดใช้งาน Windows 10/11 และ Office ได้จริง ในราว 40 วินาที
 
